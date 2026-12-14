@@ -11,6 +11,7 @@ groups:
       - "Student Champion for NSF ACCESS"
   - heading: "Student volunteer"
     items:
+      - "SCinet'26 – The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)"
       - "PASC'26 – Platform for Advanced Scientific Computing"
       - "PEARC'25 – Practice and Experience in Advanced Research Computing"
       - "HiPC'24 – International Conference on High Performance Computing, Data, and Analytics"
