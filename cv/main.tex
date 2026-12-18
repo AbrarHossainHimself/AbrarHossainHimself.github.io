@@ -1,0 +1,438 @@
+
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks,colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[normalem]{ulem} % To use \uline for underlining
+\input{glyphtounicode}
+
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  
+
+
+\begin{document}
+
+
+\begin{center}
+    \textbf{\Huge \scshape ABRAR HOSSAIN} \\ \vspace{1pt}
+    % \small \uline{\href{tel:+14193207896}{419-320-7896}} $|$ 
+    \uline{\href{mailto:abrarhossainhimself@gmail.com}{abrarhossainhimself@gmail.com}} $|$ 
+    \uline{\href{https://linkedin.com/in/abrarhossainhimself}{linkedin.com/in/abrarhossainhimself}} $|$
+    \uline{\href{https://abrarhossainhimself.github.io/}{abrarhossainhimself.github.io}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+   \resumeSubheading
+    {The University of Toledo}{Toledo, Ohio}
+    {PhD, Computer Science, GPA 3.87/4.00}%%%%{August 2025 -- Dec 2027}
+      
+    \resumeSubheading
+      {The University of Toledo}{Toledo, Ohio}
+      {Master’s, Computer Science, GPA 3.90/4.00}{August 2023 -- August 2025}
+    
+    \resumeSubheading
+      {Chittagong University of Engineering and Technology }{Chittagong, Bangladesh}
+      {Bachelors, Electrical Engineering, GPA 3.23/4.00}{March 2015 -- September 2019}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+%%
+
+    \resumeSubheading
+      {Graduate Research Assistant}{August 2023 -- Present}
+      {The University of Toledo}{Toledo, OH}
+      \resumeItemListStart
+        \resumeItem{Developed TARDIS, a power-aware HPC scheduler using GNNs, cost reduction:  ~18\% (temporal), 10-20\% (spatial)}
+        \resumeItem{Developed LASP, a MAB-based HPC tuner on edge devices, achieving 2.5\% average performance gain over default}
+        \resumeItem{Developed LoopRL, a reinforcement-learning MLIR loop transformation framework achieving up to 32.1\(\times\) speedup}
+      \resumeItemListEnd
+
+
+
+    \resumeSubheading
+      {Intern}{June 2025 -- August 2025}
+          {National Center for Supercomputing Applications}{Urbana, IL}
+      \resumeItemListStart
+        \resumeItem{Built parser for eBPF maps for 80+ VLANs and ports with configurable polling intervals via REST API}
+        \resumeItem{Integrated with InfluxDB for efficient storage and Grafana for real-time visualization}
+        \resumeItem{Added configurable logging, reducing manual reconfiguration time by 40\%}
+      \resumeItemListEnd
+
+
+
+      
+    \resumeSubheading
+      {Visitor}{August 2024 -- December 2024}
+      {NSF National Center for Atmospheric Research}{Remote}
+      \resumeItemListStart
+        \resumeItem{Set up CouchDB, Chords, and Streampipes on ACCESS Jetstreams for community weather data storage}
+        \resumeItem{Built data orchestrator for efficient data routing, achieving 39\% transmission efficiency gain}
+        \resumeItem{Reduced deployment costs by 22\%  for communities implementing the project
+        }
+        
+
+        
+    \resumeItemListEnd
+
+%%
+
+  \resumeSubheading
+      {Intern}{May 2024 -- August 2024}
+      {NSF National Center for Atmospheric Research}{Boulder, CO}
+      \resumeItemListStart
+        \resumeItem{Designed private LoRa network for 6+ data types with Raspberry Pi gateways and central server.}
+        \resumeItem{Improved wind forecasting with edge-ML, achieving 26\% accuracy gain on Raspberry Pi}
+        \resumeItem{Image analysis with TensorFlow, 23\% accuracy gain, 3x faster training, and 93\% precision on 10,000+ images}
+    \resumeItemListEnd
+
+
+% \resumeSubheading
+%   {Management Trainee}{September 2021 -- July 2023}
+%   {IPDC Finance}{Dhaka, Bangladesh}
+%   \resumeItemListStart
+%     \resumeItem{Led a deposit acquisition campaign, growing SME and retail customers.}
+%     \resumeItem{Built a live-updating performance dashboard for branch-level KPIs to support monthly business reviews}
+%     \resumeItem{Collaborated with SAM team to recover a written-off account worth 120M BDT}
+%   \resumeItemListEnd
+
+% \resumeSubheading
+%   {Supply Production Leader}{January 2021 -- September 2021}
+%   {Decathlon Sports Bangladesh}{Chattogram, Bangladesh}
+%   \resumeItemListStart
+%     \resumeItem{Led capacity, lead-time, and S\&OP planning with global stakeholders using SAP APO and BI tools}
+%     \resumeItem{Managed seasonal production planning, forecasting, and KPI tracking (DOT, AOT, RLT) for on-time delivery}
+%     \resumeItem{Improved supplier performance through data quality management and standard compliance assessments}
+%   \resumeItemListEnd
+
+% % \resumeSubheading
+% %   {Professional Development Break}{January 2020 -- January 2021}
+% %   {Chattogram, Bangladesh}{}
+
+% \resumeSubheading
+%   {Operations Intern}{October 2019 -- January 2020}
+%   {British American Tobacco}{Dhaka, Bangladesh}
+%   \resumeItemListStart
+%     \resumeItem{Developed a live trainee analytics platform using MongoDB and Flask for skill and performance tracking}
+%     \resumeItem{Worked with IWS pillar teams to analyze and streamline manufacturing workflows}
+%     \resumeItem{Authored technical training manuals and assessment materials for operators and technicians}
+%   \resumeItemListEnd
+
+% % \resumeSubheading
+% %   {Professional Development Break}{July 2019 -- October 2019 }
+% %   {Chattogram, Bangladesh}{}
+
+
+% \resumeSubheading
+%   {Electrical Engineering Intern}{June 2019 -- July 2019}
+%   {Bangladesh Power Development Board}{Shikalbaha, Bangladesh}
+%   \resumeItemListStart
+%     \resumeItem{Assisted operations engineers in monitoring and maintaining plant equipment performance}
+%     \resumeItem{Collected and reported air compressor pressure telemetry for operational analysis}
+%     \resumeItem{Gained hands-on exposure to power plant operations and safety procedures}
+%   \resumeItemListEnd
+
+    
+      
+  \resumeSubHeadingListEnd
+
+\section{Publications}
+\resumeSubHeadingListStart
+
+
+\resumeSubItem{[\href{https://dl.acm.org/doi/pdf/10.1145/3815572.3815743}{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(PASC 2026)}} • \textbf{Abrar Hossain}, Kishwar Ahmed  \textbf{XOR Bidding and Knapsack Formulations for HPC Network Resource Allocation}}
+
+\resumeSubItem{[\href{https://arxiv.org/pdf/2610.14280}{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(EuroSys 2026)}} • Md. Azahar Alam, \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{DFIT: A Framework for Building Instrumentation Tools Across
+Heterogeneous Dataflow Accelerators}}
+
+\resumeSubItem{[\href{https://ieeexplore.ieee.org/abstract/document/10884466}{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(HiPC 2024)}} • \textbf{Abrar Hossain}, Abdel-Hameed Badawy, Mohammad Atiqul Islam, Tapasya Patki, Kishwar Ahmed. \textbf{HPC Application Parameter Autotuning on Edge Devices: A Bandit Learning Approach}}
+
+\resumeSubItem{[\href{https://dl.acm.org/doi/10.1007/978-3-032-10507-3_1}
+{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(JSSPP 2025)}} • \textbf{Abrar Hossain}, Abubeker Abdurahman, Mohammad Atiqul Islam, Kishwar Ahmed. \textbf{Power-Aware Scheduling for Multi-Center HPC Electricity Cost Optimization}}
+
+\resumeSubItem{[\href{https://ieeexplore.ieee.org/abstract/document/10838714}{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(WSC 2024)}} • Abubeker Abdurahman, \textbf{Abrar Hossain}, Kevin A Brown, Kazutomo Yoshii, Kishwar Ahmed. \textbf{Scalable HPC Job Scheduling and Resource Management in SST}}
+
+
+\resumeSubItem{[\href{https://www.scitepress.org/Papers/2025/132037/132037.pdf}{\textcolor{blue}{Paper}}] • \textcolor{black}{\textbf{(IoTBDS 2025)}} • Tasnimul Hasan, \textbf{Abrar Hossain}, Mufakir Qamar Ansari, Talha Hussain Syed \textbf{Enhanced Intrusion Detection in IIoT Networks: A Lightweight Approach with Autoencoder-Based Feature Learning}}
+
+
+
+
+
+%under review
+\resumeSubItem{[\href{https://pasc-conference.org/pasc27/}{\textcolor{blue}{Paper (Under Review)}}] • \textcolor{black}{\textbf{(PASC 2027)}} • \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{Structured Reinforcement Learning for Loop Transformation in MLIR}}
+
+\resumeSubItem{[\href{https://dl.acm.org/journal/tompecs}{\textcolor{blue}{Journal Paper (Under Review)}}] • \textcolor{black}{\textbf{(TOMPECS 2027)}} • \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{Universal Acquisition for Risk Certification with
+Informative Completion Times}}
+
+
+% \resumeSubItem{[\href{https://ppopp27.sigplan.org/track/PPoPP-2027-papers}{\textcolor{blue}{Paper (Under Review)}}] • \textcolor{black}{\textbf{(PPoPP 2027)}} • Faeghe Farrokhpey, \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{CAWS: Congestion-Aware Warp Scheduling for GPU Memory-NoC Bottlenecks}}
+
+
+
+
+\resumeSubItem{[\href{https://dl.acm.org/journal/topc}{\textcolor{blue}{Journal Paper (Under Review)}}] • \textcolor{black}{\textbf{(ACM TOPC)}} • \textbf{Abrar Hossain}, Xingfu Wu, Jason Liu, Tapasya Patki, Kishwar Ahmed. \textbf{Autotuning Across the High-Performance Computing Stack: Hardware, Software, and Application Optimization Techniques}}
+
+\resumeSubItem{[\href{https://ieeexplore.ieee.org/abstract/document/10898934}{\textcolor{blue}{Workshop Paper}}] • \textcolor{black}{\textbf{(EduHiPC 2024)}} • Abubeker Abdurahman, Arihant Singh, \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{A Hands-On Approach To Teaching Parallel and Heterogeneous Computing}}
+
+\resumeSubItem{[\href{https://tcpp.cs.gsu.edu/curriculum/?q=CDER_Book_Project}{\textcolor{blue}{Book Chapter}}] • \textcolor{black}{\textbf{(TPCPD 2025)}} • Abubeker Abdurahman, \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{An Interactive Learning Module for Introducing Parallel Computing}}
+
+
+
+%poster
+
+
+\resumeSubItem{[\href{https://sc25.supercomputing.org/program/posters/research-posters/}{\textcolor{blue}{Poster}}] • \textcolor{black}{\textbf{(SC 2025)}} • \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{CROSS-HPC System Bayesian Optimization with Adaptive Transfer}}
+
+\resumeSubItem{[\href{https://www.escience-conference.org/2025/posters}{\textcolor{blue}{Poster}}] • \textcolor{black}{\textbf{(eScience 2025)}} • \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{Bandwidth Allocation for Heterogeneous HPC Data Ingestion using Dynamic Auctions}}
+
+\resumeSubItem{[\href{https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1711271}{\textcolor{blue}{Poster}}] • \textcolor{black}{\textbf{(AGU 2024)}} • \textbf{Abrar Hossain}, Keith Maull, Agbeli Ameko. \textbf{Environmental Data Sensing and Monitoring System Using Community-based Private LoRa Network}}
+
+\resumeSubItem{[\href{https://sc23.supercomputing.org/proceedings/tech_poster/tech_poster_pages/rpost149.html}{\textcolor{blue}{Poster}}] • \textcolor{black}{\textbf{(SC 2023)}} • \textbf{Abrar Hossain}, Kishwar Ahmed. \textbf{Automating HPC Model Selection on Edge Devices}}
+
+
+
+
+\resumeSubHeadingListEnd
+
+
+% %%%-----------PROJECTS-----------
+% \section{Projects}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{Fantasy Premier League points prediction using LSTM}}{March 2020 -- April 2020}
+%           \resumeItemListStart
+%             \resumeItem{Scraped understat.com for player data to train an LSTM model.}
+%             \resumeItem{Developed and deployed XGBoost and Decision Trees for performance comparison.}
+%             \resumeItem{Optimized weekly team selections using linear programming, adhering to fantasy game rules and budget limits.}
+%             \resumeItem{Frameworks used: Scikit-optimize, LSTM, XGBoost, Random Forest, Pandas, Scipy, Numpy.}
+%           \resumeItemListEnd
+
+%       % \resumeProjectHeading
+%       %     {\textbf{Fantasy Premier League Team Optimization Framework}}{October 2024 -- Ongoing}
+%       %     \resumeItemListStart
+%       %       \resumeItem{Developed an optimization framework to maximize FPL points using single and multi-period strategies.}
+%       %       \resumeItem{Implemented modeling techniques for lineup selection, chip optimization, and multi-objective decision making.}
+%       %       \resumeItem{Automated data collection from FPL API and integrated sensitivity analysis for robust performance evaluation.}
+%       %       \resumeItem{Frameworks used: Pandas, PuLP, CBC Solver, Docker, Python.}
+%       %     \resumeItemListEnd
+
+%       \resumeProjectHeading
+%           {\textbf{RAG-Based LLM Chatbot with Multimodal Capabilities}}{October 2024 -- December 2024}
+%           \resumeItemListStart
+%             \resumeItem{Developed a Generative AI application using Azure OpenAI for question answering and text-to-image generation.}
+%             \resumeItem{Designed a custom chatbot API integrated with Azure OpenAI and multimodal capabilities for conversational AI.}
+%             \resumeItem{Built an interactive web interface with Next.js and React, including an admin panel for embedding management.}
+%             \resumeItem{Frameworks used: Next.js, FastAPI, Azure OpenAI, Pinecone, TailwindCSS, LangChain, TypeScript.}
+%           \resumeItemListEnd
+
+%       % \resumeProjectHeading
+%       %     {\textbf{LoRa-enabled Environmental Data Monitoring}}{May 2024 -- August 2024}
+%       %     \resumeItemListStart
+%       %       \resumeItem{Designed IoT weather sensor mesonet to collect temperature, humidity, air quality, and UV data.}
+%       %       \resumeItem{Built a private LoRa network using custom Raspberry Pi gateways for data aggregation and transmission.}
+%       %       \resumeItem{Designed multi-tier architecture for real-time data processing, integrating sensors, gateways, and servers.}
+%       %       \resumeItem{Frameworks used: Raspberry Pi, Adafruit Feather, LoRa, Python, Docker, MQTT.}
+%       %     \resumeItemListEnd
+
+%       \resumeProjectHeading
+%           {\textbf{Spoti-safe: Spotify Playlist Backup Platform}}{May 2024 -- June 2024}
+%           \resumeItemListStart
+%             \resumeItem{Developed a Flask-based web application to back up Spotify playlists by exporting track information to CSV files.}
+%             \resumeItem{Integrated Spotify OAuth for secure access to both public and private playlists using Authlib.}
+%             \resumeItem{Implemented RESTful API endpoints to retrieve playlist details and automate data extraction.}
+%             \resumeItem{Frameworks used: Flask, Authlib, Spotify Web API, Pandas.}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+
+%%% Publications and Posters %%%%
+
+
+
+% --- Awards & Honors ---
+\section{Awards \& Honors}
+  \resumeSubHeadingListStart
+    \resumeSubItem{SGX3 Rising Star of the Year Award (2025)}
+    \resumeSubItem{University of Toledo Graduate Research Assistant Recognition Award (2025)}
+    \resumeSubItem{Midwest RCD Symposium Scholarship (2025)}
+    \resumeSubItem{CRA-WP Grad Cohort for IDEALS Scholarship (2024)}
+    \resumeSubItem{Friends Education Fund Scholarship (2024)}
+    \resumeSubItem{Bangladesh Sweden Trust Fund Scholarship (2024)}
+  \resumeSubHeadingListEnd
+
+% --- Research & Travel Grants ---
+\section{Research \& Travel Grants}
+  \resumeSubHeadingListStart
+    \resumeSubItem{NSF Travel Grants: eScience 2025, Cluster 2025}
+    \resumeSubItem{Workshop Travel Grant: BRICCS Pathway'26, RMACC HPC Sys Admin'26, CI4FAIR'25, Midwest RCD('25,'26). RCD Nexus'26}
+    \resumeSubItem{SIParCS Student Travel Grant (2024, 2025)}
+    \resumeSubItem{USRSE25 Building Engagement (BE) Travel Grant (2025)}
+    \resumeSubItem{AGU Student Travel Grant (2024)}
+    \resumeSubItem{IEEE HiPC TCPP Travel Grant (2024)}
+    \resumeSubItem{SIGHPC PASC Travel Grant (2026)}
+    \resumeSubItem{SCinet'26 Student SC 2026}
+  \resumeSubHeadingListEnd
+
+
+%%%Reviewer and Volunteer Activity%%%%
+
+\section{Professional and Volunteer Activities}
+\resumeSubHeadingListStart
+
+  \resumeSubItem{
+    \textbf{Professional Engagements:}
+    \begin{itemize}
+      \item Student Champion for \textit{NSF ACCESS}
+      \item Reviewer for \textit{Future Generation Computer Systems}
+      \item Reviewer for \textit{HPEC’25 – Extended Abstracts}
+      \item PC Member for \textit{PEARC’26 – Tutorials and Workshops}
+      \item PC Member for \textit{PEARC’25 – Short Papers, Tutorials and Workshops}
+      \item PC Member for \textit{PEARC’25 – Posters and Visualization}
+    \end{itemize}
+  }
+
+  \resumeSubItem{
+    \textbf{Conference Volunteer Roles:}
+    \begin{itemize}
+        \item Student Volunteer at \textit{SCinet'26 – The International Conference for High Performance Computing, Networking, Storage, and Analysis (SC)}
+        \item Student Volunteer at \textit{PASC’26 –  Platform for Advanced Scientific Computing}
+      \item Student Volunteer at \textit{PEARC’25 – Practice and Experience in Advanced Research Computing}
+      \item Student Volunteer at \textit{HiPC’24 – International Conference on High Performance Computing, Data, and Analytics}
+      \item Student Volunteer at \textit{AGU’24 – American Geophysical Union Fall Meeting}
+    \end{itemize}
+  }
+
+  % \resumeSubItem{
+  %   \textbf{Community Service and Leadership:}
+  %   \begin{itemize}
+  %     \item Student Volunteer for \textit{Klar Leadership Academy's Hunger-Relief Initiative}
+  %   \end{itemize}
+  % }
+
+  % \resumeSubItem{
+  %   \textbf{Professional Memberships:} ACM, IEEE
+  % }
+
+\resumeSubHeadingListEnd
+
+
+
+
+
+%%%
+%-----------PROGRAMMING SKILLS-----------
+%%%% General %%%%%
+
+
+% \section{Technical Skills}
+% \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Programming Languages}{: Python, Bash, PowerShell, C, SQL, R, HTML/CSS} \\
+%      \textbf{Libraries \& Frameworks}{: NumPy, Pandas, Matplotlib, TensorFlow, PyTorch, BoTorch, Scikit-learn, PuLP, CBC} \\
+%      \textbf{Optimization \& Modeling Tools}{: Pyomo, GAMS, MATLAB} \\
+%      \textbf{Developer Tools}{: Git, Linux, Docker, Kubernetes, Podman} \\
+%      \textbf{Cloud Platforms}{: Google Cloud Platform (GCP), Amazon Web Services (AWS), Microsoft Azure} 
+%     }}
+%  \end{itemize}
+
+
+%%% Sys admins %%%%
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, C, C++, R} \\
+     \textbf{Operating Systems}{: Linux (Ubuntu, CentOS, Debian), Windows Server (Active Directory, Group Policy)} \\
+     \textbf{Networking}{: TCP/IP, DNS, DHCP, Firewalls (iptables, ufw), VPN (WireGuard, OpenVPN)} \\
+     \textbf{Automation \& Scripting}{: Bash, Python, PowerShell, Ansible, Terraform} \\
+     \textbf{Cloud Platforms}{: Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure} \\
+     \textbf{Virtualization \& Containers}{: VMware, KVM, Docker, Kubernetes, Proxmox} \\
+     \textbf{Monitoring \& Logging}{: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), Nagios} \\
+     \textbf{Backup \& Disaster Recovery}{: Rsync, Bacula, Veeam, RAID} \\
+     \textbf{Version Control \& CI/CD}{: Git, GitHub, GitLab, Jenkins, ArgoCD} \\
+    }}
+\end{itemize}
+%-------------------------------------------
+\end{document}
